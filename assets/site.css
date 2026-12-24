@@ -109,6 +109,26 @@ a.card:hover { transform: translateY(-4px); }
 .about ul { padding-left: 22px; margin: 6px 0; }
 .about p { margin: 10px 0; }
 
+/* Glug Lab: the colours of its store banner */
+.glug-hero { background: linear-gradient(180deg, #a45f68 0%, #8d4f66 55%, #4a1f3b 100%); color: #fff6ee; }
+.glug-hero .wrap { padding-top: 30px; padding-bottom: 44px; }
+.glug-hero .crumb a { color: #ffe2d0; }
+.glug-banner { border-radius: var(--radius); overflow: hidden; box-shadow: 0 22px 48px rgba(46, 10, 36, .4); }
+.glug-banner img { width: 100%; }
+.glug-hero .title-row .meta { color: #ffd9c4; font-size: 17px; font-weight: 600; }
+.glug-soon { margin-left: auto; padding: 12px 20px; border-radius: 999px; background: #ffc93c; color: #3f0e2b;
+  font-weight: 800; font-size: 15px; box-shadow: 0 4px 0 #c98a0e; }
+.glug-gallery { padding-bottom: 24px; }
+.glug-gallery .shots { gap: 18px; }
+.glug-gallery .shots img { width: 250px; }
+.glug-about { padding-top: 24px; }
+.glug-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.glug-card { background: var(--card); border-radius: var(--radius); padding: 22px 24px; box-shadow: 0 5px 0 var(--edge);
+  border-top: 6px solid #ff9a1f; }
+.glug-card h3 { margin: 0 0 6px; font-size: 19px; color: #3f0e2b; }
+.glug-card p { margin: 0; color: var(--ink-soft); }
+.glug-links { margin: 30px 0 0; }
+
 /* 404 */
 .lost { min-height: 70vh; display: grid; place-items: center; text-align: center; background: var(--grad); }
 .lost h1 { font-size: 72px; margin: 0; }
@@ -120,6 +140,8 @@ a.card:hover { transform: translateY(-4px); }
   .section { padding: 44px 0; }
   .contact { padding: 26px; }
   .title-row .btn { margin-left: 0; }
+  .glug-soon { margin-left: 0; }
+  .glug-gallery .shots img { width: 66vw; max-width: 260px; }
   .shots img { width: 62vw; max-width: 240px; }
   .card.soon { min-height: 84px; }
   .card.soon ~ .card.soon { display: none; }
